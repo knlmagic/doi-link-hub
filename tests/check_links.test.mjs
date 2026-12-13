@@ -1,18 +1,18 @@
-// Runs the real scripts/check_links.mjs against a local test server.
-// No request leaves this machine, and the repo's own assets/health.json is not touched.
+// Runs a copy of the real scripts/ folder against a local test server.
+// The copy lives in a temp folder with its own assets/, so no request leaves
+// this machine and the repo's own assets/health.json is never touched.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import http from 'node:http';
 import { execFile } from 'node:child_process';
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
 
 const run = promisify(execFile);
-const SCRIPT = fileURLToPath(new URL('../scripts/check_links.mjs', import.meta.url));
-const REAL_HEALTH = fileURLToPath(new URL('../assets/health.json', import.meta.url));
+const SCRIPTS_DIR = fileURLToPath(new URL('../scripts', import.meta.url));
 
 const ROUTES = {
   '/ok': 200,
@@ -38,20 +38,21 @@ test('check_links.mjs: redirects are healthy, real failures are not', { timeout:
   const hits = {};
   const server = await startServer(hits);
   const base = `http://127.0.0.1:${server.address().port}`;
-  const dir = await mkdtemp(path.join(tmpdir(), 'linkhub-'));
-  const stateFile = path.join(dir, 'statePortals.json');
-  const healthFile = path.join(dir, 'health.json');
   const url = route => base + route;
   const links = Object.keys(ROUTES).map(route => ({ label: route, url: url(route), type: 'test' }));
-  await writeFile(stateFile, JSON.stringify({ states: [{ stateCode: 'ZZ', stateName: 'Test', links }] }));
-  const realHealthBefore = await readFile(REAL_HEALTH, 'utf8');
+
+  // temp/scripts is a copy of the repo's scripts/, temp/assets holds the test data.
+  const dir = await mkdtemp(path.join(tmpdir(), 'linkhub-'));
+  await cp(SCRIPTS_DIR, path.join(dir, 'scripts'), { recursive: true });
+  await mkdir(path.join(dir, 'assets'));
+  await writeFile(
+    path.join(dir, 'assets', 'statePortals.json'),
+    JSON.stringify({ states: [{ stateCode: 'ZZ', stateName: 'Test', links }] }),
+  );
 
   try {
-    await run(process.execPath, [SCRIPT], {
-      env: { ...process.env, LINKHUB_STATE_FILE: stateFile, LINKHUB_HEALTH_FILE: healthFile },
-      timeout: 150000,
-    });
-    const health = JSON.parse(await readFile(healthFile, 'utf8'));
+    await run(process.execPath, [path.join(dir, 'scripts', 'check_links.mjs')], { timeout: 150000 });
+    const health = JSON.parse(await readFile(path.join(dir, 'assets', 'health.json'), 'utf8'));
 
     assert.equal(typeof health.updatedAt, 'string');
     assert.deepEqual(Object.keys(health.results).sort(), links.map(l => l.url).sort());
@@ -72,9 +73,6 @@ test('check_links.mjs: redirects are healthy, real failures are not', { timeout:
     assert.equal(hits['/moved'], 1, 'a 302 must not be retried or re-fetched');
     assert.equal(hits['/permanent'], 1, 'a 301 must not be retried or re-fetched');
     assert.equal(hits['/ok'], 1, 'a 200 needs one request');
-
-    // The override must really redirect the output.
-    assert.equal(await readFile(REAL_HEALTH, 'utf8'), realHealthBefore, 'assets/health.json must not change');
   } finally {
     server.close();
     await rm(dir, { recursive: true, force: true });
