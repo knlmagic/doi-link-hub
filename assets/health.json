@@ -1,12 +1,7 @@
 {
-  "updatedAt": "2026-12-21T18:27:41.140Z",
+  "updatedAt": "2026-12-28T19:38:05.717Z",
   "results": {
     "https://www.google.com/search?q=Alabama+Department+of+Insurance+SERFF+public+access": {
-      "ok": true,
-      "status": 200,
-      "err": ""
-    },
-    "https://www.google.com/search?q=Arizona+Department+of+Insurance+SERFF+public+access": {
       "ok": true,
       "status": 200,
       "err": ""
@@ -16,14 +11,9 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/AL": {
+    "https://www.google.com/search?q=Arizona+Department+of+Insurance+SERFF+public+access": {
       "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/AK": {
-      "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Arkansas+Department+of+Insurance+SERFF+public+access": {
@@ -31,14 +21,29 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/AR": {
+    "https://filingaccess.serff.com/sfa/home/AK": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://filingaccess.serff.com/sfa/home/AZ": {
       "ok": true,
-      "status": 202,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/AL": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/CA": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/AR": {
+      "ok": true,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Colorado+Department+of+Insurance+SERFF+public+access": {
@@ -46,9 +51,84 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/CA": {
+    "https://www.google.com/search?q=Connecticut+Department+of+Insurance+SERFF+public+access": {
       "ok": true,
-      "status": 202,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/CO": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://www.google.com/search?q=Delaware+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://www.google.com/search?q=District+of+Columbia+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/DE": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/CT": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/DC": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://www.google.com/search?q=Hawaii+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://www.google.com/search?q=Georgia+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://www.google.com/search?q=Idaho+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/HI": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/GA": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/ID": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/IL": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://www.google.com/search?q=Indiana+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/IN": {
+      "ok": true,
+      "status": 200,
       "err": ""
     },
     "https://www.insurance.ca.gov/0250-insurers/0800-rate-filings/": {
@@ -61,97 +141,7 @@
       "status": 200,
       "err": ""
     },
-    "https://www.google.com/search?q=Connecticut+Department+of+Insurance+SERFF+public+access": {
-      "ok": true,
-      "status": 200,
-      "err": ""
-    },
-    "https://www.google.com/search?q=Delaware+Department+of+Insurance+SERFF+public+access": {
-      "ok": true,
-      "status": 200,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/CT": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/CO": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://www.google.com/search?q=District+of+Columbia+Department+of+Insurance+SERFF+public+access": {
-      "ok": true,
-      "status": 200,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/DC": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/DE": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://www.google.com/search?q=Georgia+Department+of+Insurance+SERFF+public+access": {
-      "ok": true,
-      "status": 200,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/GA": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://www.google.com/search?q=Hawaii+Department+of+Insurance+SERFF+public+access": {
-      "ok": true,
-      "status": 200,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/HI": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://www.google.com/search?q=Idaho+Department+of+Insurance+SERFF+public+access": {
-      "ok": true,
-      "status": 200,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/ID": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/IL": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://idoi.illinois.gov/companies/rate-rule-form-filings-public-access.html": {
-      "ok": true,
-      "status": 200,
-      "err": ""
-    },
-    "https://www.google.com/search?q=Indiana+Department+of+Insurance+SERFF+public+access": {
-      "ok": true,
-      "status": 200,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/IN": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
     "https://www.google.com/search?q=Iowa+Department+of+Insurance+SERFF+public+access": {
-      "ok": true,
-      "status": 200,
-      "err": ""
-    },
-    "https://www.google.com/search?q=Kentucky+Department+of+Insurance+SERFF+public+access": {
       "ok": true,
       "status": 200,
       "err": ""
@@ -161,19 +151,14 @@
       "status": 200,
       "err": ""
     },
+    "https://www.google.com/search?q=Kentucky+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
     "https://filingaccess.serff.com/sfa/home/IA": {
       "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/KY": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/KS": {
-      "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Louisiana+Department+of+Insurance+SERFF+public+access": {
@@ -181,9 +166,9 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/LA": {
+    "https://filingaccess.serff.com/sfa/home/KS": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Maine+Department+of+Insurance+SERFF+public+access": {
@@ -191,9 +176,19 @@
       "status": 200,
       "err": ""
     },
+    "https://filingaccess.serff.com/sfa/home/LA": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/KY": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
     "https://filingaccess.serff.com/sfa/home/ME": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Maryland+Department+of+Insurance+SERFF+public+access": {
@@ -201,19 +196,14 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/MD": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
     "https://www.google.com/search?q=Massachusetts+Department+of+Insurance+SERFF+public+access": {
       "ok": true,
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/MA": {
+    "https://filingaccess.serff.com/sfa/home/MD": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Michigan+Department+of+Insurance+SERFF+public+access": {
@@ -226,9 +216,9 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/MI": {
+    "https://filingaccess.serff.com/sfa/home/MA": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Mississippi+Department+of+Insurance+SERFF+public+access": {
@@ -236,14 +226,14 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/MS": {
+    "https://filingaccess.serff.com/sfa/home/MI": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/MN": {
+    "https://filingaccess.serff.com/sfa/home/MS": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Missouri+Department+of+Insurance+SERFF+public+access": {
@@ -251,9 +241,9 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/MO": {
+    "https://filingaccess.serff.com/sfa/home/MN": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Montana+Department+of+Insurance+SERFF+public+access": {
@@ -261,12 +251,17 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/MT": {
+    "https://www.google.com/search?q=Nebraska+Department+of+Insurance+SERFF+public+access": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
-    "https://www.google.com/search?q=Nebraska+Department+of+Insurance+SERFF+public+access": {
+    "https://filingaccess.serff.com/sfa/home/MO": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/MT": {
       "ok": true,
       "status": 200,
       "err": ""
@@ -278,12 +273,7 @@
     },
     "https://filingaccess.serff.com/sfa/home/NE": {
       "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/NV": {
-      "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=New+Hampshire+Department+of+Insurance+SERFF+public+access": {
@@ -291,9 +281,9 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/NH": {
+    "https://filingaccess.serff.com/sfa/home/NV": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=New+Jersey+Department+of+Insurance+SERFF+public+access": {
@@ -301,9 +291,14 @@
       "status": 200,
       "err": ""
     },
+    "https://filingaccess.serff.com/sfa/home/NH": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
     "https://filingaccess.serff.com/sfa/home/NJ": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=New+Mexico+Department+of+Insurance+SERFF+public+access": {
@@ -313,12 +308,7 @@
     },
     "https://filingaccess.serff.com/sfa/home/NM": {
       "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/NY": {
-      "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=North+Carolina+Department+of+Insurance+SERFF+public+access": {
@@ -326,12 +316,22 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/NC": {
+    "https://filingaccess.serff.com/sfa/home/NY": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=North+Dakota+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/NC": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/ND": {
       "ok": true,
       "status": 200,
       "err": ""
@@ -341,29 +341,24 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/ND": {
+    "https://www.google.com/search?q=Oklahoma+Department+of+Insurance+SERFF+public+access": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://filingaccess.serff.com/sfa/home/OH": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://www.google.com/search?q=Oklahoma+Department+of+Insurance+SERFF+public+access": {
       "ok": true,
       "status": 200,
       "err": ""
     },
     "https://filingaccess.serff.com/sfa/home/OK": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://filingaccess.serff.com/sfa/home/OR": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Pennsylvania+Department+of+Insurance+SERFF+public+access": {
@@ -373,7 +368,7 @@
     },
     "https://filingaccess.serff.com/sfa/home/PA": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Rhode+Island+Department+of+Insurance+SERFF+public+access": {
@@ -383,11 +378,6 @@
     },
     "https://filingaccess.serff.com/sfa/home/RI": {
       "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://www.google.com/search?q=South+Dakota+Department+of+Insurance+SERFF+public+access": {
-      "ok": true,
       "status": 200,
       "err": ""
     },
@@ -396,14 +386,14 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/SD": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
     "https://filingaccess.serff.com/sfa/home/SC": {
       "ok": true,
-      "status": 202,
+      "status": 200,
+      "err": ""
+    },
+    "https://www.google.com/search?q=South+Dakota+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Tennessee+Department+of+Insurance+SERFF+public+access": {
@@ -411,22 +401,32 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/TN": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/TX": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://www.tdi.texas.gov/commercial/pcapproval.html": {
+    "https://filingaccess.serff.com/sfa/home/SD": {
       "ok": true,
       "status": 200,
       "err": ""
     },
-    "https://www.tdi.texas.gov/company/serff/index.html": {
+    "https://filingaccess.serff.com/sfa/home/TN": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/TX": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/UT": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://www.google.com/search?q=Utah+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/VT": {
       "ok": true,
       "status": 200,
       "err": ""
@@ -436,12 +436,7 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/UT": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://www.google.com/search?q=Utah+Department+of+Insurance+SERFF+public+access": {
+    "https://filingaccess.serff.com/sfa/home/VA": {
       "ok": true,
       "status": 200,
       "err": ""
@@ -451,14 +446,9 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/VT": {
+    "https://filingaccess.serff.com/sfa/home/WA": {
       "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://filingaccess.serff.com/sfa/home/VA": {
-      "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://dfr.oregon.gov/rates-forms/pages/serff-public-review.aspx": {
@@ -466,17 +456,12 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/WA": {
-      "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://www.insurance.wa.gov/insurers-regulated-entities/rate-and-form-filing/serff-guidelines": {
+    "https://idoi.illinois.gov/companies/rate-rule-form-filings-public-access.html": {
       "ok": true,
       "status": 200,
       "err": ""
     },
-    "https://www.insurance.wa.gov/insurers-regulated-entities/rate-and-form-filing/search-company-filings-serff-filing-access": {
+    "https://filingaccess.serff.com/sfa/home/WV": {
       "ok": true,
       "status": 200,
       "err": ""
@@ -486,12 +471,17 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/WV": {
+    "https://filingaccess.serff.com/sfa/home/WI": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
     "https://www.google.com/search?q=Wisconsin+Department+of+Insurance+SERFF+public+access": {
+      "ok": true,
+      "status": 200,
+      "err": ""
+    },
+    "https://filingaccess.serff.com/sfa/home/WY": {
       "ok": true,
       "status": 200,
       "err": ""
@@ -501,19 +491,14 @@
       "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/WY": {
+    "https://www.insurance.wa.gov/insurers-regulated-entities/rate-and-form-filing/search-company-filings-serff-filing-access": {
       "ok": true,
-      "status": 202,
+      "status": 200,
       "err": ""
     },
-    "https://filingaccess.serff.com/sfa/home/WI": {
+    "https://www.insurance.wa.gov/insurers-regulated-entities/rate-and-form-filing/serff-guidelines": {
       "ok": true,
-      "status": 202,
-      "err": ""
-    },
-    "https://floir.com/": {
-      "ok": false,
-      "status": 302,
+      "status": 200,
       "err": ""
     },
     "https://www.dfs.ny.gov/apps_and_licensing/health_insurers/serff_filing_instructions/ah_filings_ny": {
@@ -525,6 +510,21 @@
       "ok": false,
       "status": 302,
       "err": ""
+    },
+    "https://floir.com/": {
+      "ok": false,
+      "status": 302,
+      "err": ""
+    },
+    "https://www.tdi.texas.gov/company/serff/index.html": {
+      "ok": false,
+      "status": 0,
+      "err": "fetch failed"
+    },
+    "https://www.tdi.texas.gov/commercial/pcapproval.html": {
+      "ok": false,
+      "status": 0,
+      "err": "fetch failed"
     }
   }
 }
