@@ -6,8 +6,10 @@
  * - Intended to run in CI (GitHub Actions) on a schedule
  */
 import fs from 'fs/promises';
+import { classifyStatus, isHealthy } from './lib/health.mjs';
 
 const STATE_FILE = new URL('../assets/statePortals.json', import.meta.url);
+
 const HEALTH_FILE = new URL('../assets/health.json', import.meta.url);
 
 const concurrency = 8;
@@ -52,6 +54,12 @@ async function attemptCheck(url) {
   } catch (e) {
     // Timeout or network error on HEAD; fall through to GET
   }
+
+  const status = res?.status;
+  if (status !== undefined && isHealthy(status)) {
+    return { ok: true, status, err: '' };
+  }
+
   if (!res || !res.ok || res.status >= 400 || res.status === 405) {
     try {
       res = await fetchOnce(url, { method: 'GET' });
@@ -59,7 +67,10 @@ async function attemptCheck(url) {
       return { ok: false, status: 0, err: e.message };
     }
   }
-  return { ok: res.ok, status: res.status, err: '' };
+
+  const finalStatus = res?.status;
+  return { ok: isHealthy(finalStatus), status: finalStatus || 0, err: '' };
+
 }
 
 async function checkUrl(url, retries = DEFAULT_RETRIES) {
